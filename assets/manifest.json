@@ -1,13 +1,83 @@
 {
   "summary": {
-    "totalNormalBytes": 445175571,
-    "totalLiteBytes": 151612266,
-    "totalNormalFormatted": "424.55 MB",
-    "totalLiteFormatted": "144.59 MB",
-    "totalSavedFormatted": "279.96 MB",
+    "totalNormalBytes": 478774768,
+    "totalLiteBytes": 160922307,
+    "totalNormalFormatted": "456.60 MB",
+    "totalLiteFormatted": "153.47 MB",
+    "totalSavedFormatted": "303.13 MB",
     "totalSavedPercent": 66
   },
   "assets": {
+    "assets/images/crash-landing/1-nose-dive-jungle.png": {
+      "normalPath": "assets/images/crash-landing/1-nose-dive-jungle.png",
+      "litePath": "assets/lite/crash-landing/1-nose-dive-jungle.png",
+      "normalSize": 3421877,
+      "liteSize": 872448,
+      "normalSizeFormatted": "3.26 MB",
+      "liteSizeFormatted": "0.83 MB",
+      "savedPercent": 75,
+      "mtime": 1796248859
+    },
+    "assets/images/crash-landing/2-belly-skid-snowy-plains.png": {
+      "normalPath": "assets/images/crash-landing/2-belly-skid-snowy-plains.png",
+      "litePath": "assets/lite/crash-landing/2-belly-skid-snowy-plains.png",
+      "normalSize": 2779693,
+      "liteSize": 531312,
+      "normalSizeFormatted": "2.65 MB",
+      "liteSizeFormatted": "0.51 MB",
+      "savedPercent": 81,
+      "mtime": 1796246702
+    },
+    "assets/images/crash-landing/3-intact-ocean.png": {
+      "normalPath": "assets/images/crash-landing/3-intact-ocean.png",
+      "litePath": "assets/lite/crash-landing/3-intact-ocean.png",
+      "normalSize": 2786213,
+      "liteSize": 513956,
+      "normalSizeFormatted": "2.66 MB",
+      "liteSizeFormatted": "0.49 MB",
+      "savedPercent": 82,
+      "mtime": 1796244080
+    },
+    "assets/images/crash-landing/4-cartwheel-taiga.png": {
+      "normalPath": "assets/images/crash-landing/4-cartwheel-taiga.png",
+      "litePath": "assets/lite/crash-landing/4-cartwheel-taiga.png",
+      "normalSize": 3497056,
+      "liteSize": 844211,
+      "normalSizeFormatted": "3.34 MB",
+      "liteSizeFormatted": "0.81 MB",
+      "savedPercent": 76,
+      "mtime": 1796247262
+    },
+    "assets/images/crash-landing/cabin-walk.gif": {
+      "normalPath": "assets/images/crash-landing/cabin-walk.gif",
+      "litePath": "assets/lite/crash-landing/cabin-walk.gif",
+      "normalSize": 7956689,
+      "liteSize": 4176791,
+      "normalSizeFormatted": "7.59 MB",
+      "liteSizeFormatted": "3.98 MB",
+      "savedPercent": 48,
+      "mtime": 1796253919
+    },
+    "assets/images/crash-landing/crash-forms.png": {
+      "normalPath": "assets/images/crash-landing/crash-forms.png",
+      "litePath": "assets/lite/crash-landing/crash-forms.png",
+      "normalSize": 739975,
+      "liteSize": 184145,
+      "normalSizeFormatted": "0.71 MB",
+      "liteSizeFormatted": "0.18 MB",
+      "savedPercent": 75,
+      "mtime": 1796249428
+    },
+    "assets/images/crash-landing/plane-crash-360.gif": {
+      "normalPath": "assets/images/crash-landing/plane-crash-360.gif",
+      "litePath": "assets/lite/crash-landing/plane-crash-360.gif",
+      "normalSize": 12293682,
+      "liteSize": 2165249,
+      "normalSizeFormatted": "11.72 MB",
+      "liteSizeFormatted": "2.06 MB",
+      "savedPercent": 82,
+      "mtime": 1796241334
+    },
     "assets/images/cubeatlas/banner.png": {
       "normalPath": "assets/images/cubeatlas/banner.png",
       "litePath": "assets/lite/cubeatlas/banner.png",
@@ -347,6 +417,66 @@
       "liteSizeFormatted": "2.7 KB",
       "savedPercent": 65,
       "mtime": 1793842800
+    },
+    "assets/images/curseforge/crash-landing/banner.png": {
+      "normalPath": "assets/images/curseforge/crash-landing/banner.png",
+      "litePath": "assets/lite/curseforge/crash-landing/banner.png",
+      "normalSize": 88053,
+      "liteSize": 11059,
+      "normalSizeFormatted": "86.0 KB",
+      "liteSizeFormatted": "10.8 KB",
+      "savedPercent": 87,
+      "mtime": 1796241368
+    },
+    "assets/images/curseforge/crash-landing/btn-web.png": {
+      "normalPath": "assets/images/curseforge/crash-landing/btn-web.png",
+      "litePath": "assets/lite/curseforge/crash-landing/btn-web.png",
+      "normalSize": 4161,
+      "liteSize": 1230,
+      "normalSizeFormatted": "4.1 KB",
+      "liteSizeFormatted": "1.2 KB",
+      "savedPercent": 70,
+      "mtime": 1796241370
+    },
+    "assets/images/curseforge/crash-landing/btn-world-config.png": {
+      "normalPath": "assets/images/curseforge/crash-landing/btn-world-config.png",
+      "litePath": "assets/lite/curseforge/crash-landing/btn-world-config.png",
+      "normalSize": 11465,
+      "liteSize": 2412,
+      "normalSizeFormatted": "11.2 KB",
+      "liteSizeFormatted": "2.4 KB",
+      "savedPercent": 79,
+      "mtime": 1796241603
+    },
+    "assets/images/curseforge/crash-landing/h-config.png": {
+      "normalPath": "assets/images/curseforge/crash-landing/h-config.png",
+      "litePath": "assets/lite/curseforge/crash-landing/h-config.png",
+      "normalSize": 6445,
+      "liteSize": 2249,
+      "normalSizeFormatted": "6.3 KB",
+      "liteSizeFormatted": "2.2 KB",
+      "savedPercent": 65,
+      "mtime": 1796241374
+    },
+    "assets/images/curseforge/crash-landing/h-features.png": {
+      "normalPath": "assets/images/curseforge/crash-landing/h-features.png",
+      "litePath": "assets/lite/curseforge/crash-landing/h-features.png",
+      "normalSize": 6343,
+      "liteSize": 2187,
+      "normalSizeFormatted": "6.2 KB",
+      "liteSizeFormatted": "2.1 KB",
+      "savedPercent": 66,
+      "mtime": 1796241371
+    },
+    "assets/images/curseforge/crash-landing/h-multiplayer.png": {
+      "normalPath": "assets/images/curseforge/crash-landing/h-multiplayer.png",
+      "litePath": "assets/lite/curseforge/crash-landing/h-multiplayer.png",
+      "normalSize": 7545,
+      "liteSize": 2792,
+      "normalSizeFormatted": "7.4 KB",
+      "liteSizeFormatted": "2.7 KB",
+      "savedPercent": 63,
+      "mtime": 1796241373
     },
     "assets/images/curseforge/cubeatlas/banner.png": {
       "normalPath": "assets/images/curseforge/cubeatlas/banner.png",
@@ -1166,7 +1296,7 @@
       "normalSizeFormatted": "5.97 MB",
       "liteSizeFormatted": "5.97 MB",
       "savedPercent": 0,
-      "mtime": 1795801960
+      "mtime": 1778881993
     },
     "assets/images/tnt-fall-blocks/tnt-logic-prism-256.gif": {
       "normalPath": "assets/images/tnt-fall-blocks/tnt-logic-prism-256.gif",
