@@ -1,13 +1,23 @@
 {
   "summary": {
-    "totalNormalBytes": 478774768,
-    "totalLiteBytes": 160922307,
-    "totalNormalFormatted": "456.60 MB",
-    "totalLiteFormatted": "153.47 MB",
-    "totalSavedFormatted": "303.13 MB",
+    "totalNormalBytes": 486490900,
+    "totalLiteBytes": 166908311,
+    "totalNormalFormatted": "463.95 MB",
+    "totalLiteFormatted": "159.18 MB",
+    "totalSavedFormatted": "304.78 MB",
     "totalSavedPercent": 66
   },
   "assets": {
+    "assets/images/crash-landing/1-nose-dive-jungle.gif": {
+      "normalPath": "assets/images/crash-landing/1-nose-dive-jungle.gif",
+      "litePath": "assets/lite/crash-landing/1-nose-dive-jungle.gif",
+      "normalSize": 7716132,
+      "liteSize": 5986004,
+      "normalSizeFormatted": "7.36 MB",
+      "liteSizeFormatted": "5.71 MB",
+      "savedPercent": 22,
+      "mtime": 1796257100
+    },
     "assets/images/crash-landing/1-nose-dive-jungle.png": {
       "normalPath": "assets/images/crash-landing/1-nose-dive-jungle.png",
       "litePath": "assets/lite/crash-landing/1-nose-dive-jungle.png",
