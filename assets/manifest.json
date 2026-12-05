@@ -1,7 +1,7 @@
 {
   "summary": {
-    "totalNormalBytes": 486490900,
-    "totalLiteBytes": 166908311,
+    "totalNormalBytes": 486490114,
+    "totalLiteBytes": 166907622,
     "totalNormalFormatted": "463.95 MB",
     "totalLiteFormatted": "159.18 MB",
     "totalSavedFormatted": "304.78 MB",
@@ -381,12 +381,12 @@
     "assets/images/curseforge/common/btn-web-big.png": {
       "normalPath": "assets/images/curseforge/common/btn-web-big.png",
       "litePath": "assets/lite/curseforge/common/btn-web-big.png",
-      "normalSize": 8538,
-      "liteSize": 1730,
-      "normalSizeFormatted": "8.3 KB",
-      "liteSizeFormatted": "1.7 KB",
-      "savedPercent": 80,
-      "mtime": 1793842800
+      "normalSize": 7752,
+      "liteSize": 1675,
+      "normalSizeFormatted": "7.6 KB",
+      "liteSizeFormatted": "1.6 KB",
+      "savedPercent": 78,
+      "mtime": 1796471054
     },
     "assets/images/curseforge/common/btn-web.png": {
       "normalPath": "assets/images/curseforge/common/btn-web.png",
@@ -1306,7 +1306,7 @@
       "normalSizeFormatted": "5.97 MB",
       "liteSizeFormatted": "5.97 MB",
       "savedPercent": 0,
-      "mtime": 1796303813
+      "mtime": 1778881993
     },
     "assets/images/tnt-fall-blocks/tnt-logic-prism-256.gif": {
       "normalPath": "assets/images/tnt-fall-blocks/tnt-logic-prism-256.gif",
